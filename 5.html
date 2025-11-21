@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="5.css">
+   
+</head>
+<body>
+
+  <div >
+   <nav>    
+  <div id="navAdd" class="active">Add a Product</div>.
+  <div id="navShow1">Show Products</div>
+  <div id="navShow2">Show Products-2</div>
+</nav>
+
+
+<section id="addSection" class="active-section">
+  <h2>Add Product </h2>
+  <input type="text" id="name" placeholder="Product Name">
+  <input type="number" id="price" placeholder="Price">
+  <input type="hidden" id="index">
+  <button id="btnsubmit" onclick="onSubmit()">Submit</button>
+  <div id="list"></div>
+</section>
+
+
+<section id="showSection1">
+  <h2>List of Products</h2>
+  <div id="listTable"></div>
+</section>
+
+
+<section id="showSection2">
+  <h2>List of Products-2</h2>
+  <div id="products2Grid"></div>
+</section>
+
+</div>
+<script src="5.js"></script>
+
+</body>
+</html>
